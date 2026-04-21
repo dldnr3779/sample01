@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        width: 150px;
+        height: 150px;
+        background-color: #ccc;
+        margin: 50px;
+      }
+      .box1 {
+        clip-path: polygon(
+          50% 0%,
+          83% 12%,
+          100% 43%,
+          94% 78%,
+          68% 100%,
+          32% 100%,
+          6% 78%,
+          0% 43%,
+          17% 12%
+        );
+      }
+      .box2 {
+        clip-path: polygon(
+          10% 25%,
+          35% 25%,
+          35% 0%,
+          65% 0%,
+          65% 25%,
+          90% 25%,
+          90% 50%,
+          65% 50%,
+          65% 100%,
+          35% 100%,
+          35% 50%,
+          10% 50%
+        );
+      }
+      .box3 {
+        clip-path: polygon(
+          0 0,
+          25% 27%,
+          51% 25%,
+          100% 0,
+          85% 15%,
+          56% 43%,
+          100% 56%,
+          56% 68%,
+          100% 100%,
+          28% 83%,
+          15% 85%,
+          0 100%
+        );
+        animation: ani 3s forwards;
+      }
+      @keyframes ani {
+        0% {
+        }
+        100% {
+          clip-path: polygon(
+            50% 0%,
+            90% 20%,
+            100% 60%,
+            75% 100%,
+            25% 100%,
+            0% 60%,
+            10% 20%
+          );
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box1">box1</div>
+    <div class="box2">box2</div>
+    <div class="box3">box3</div>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        height: 100vh;
+        background-color: orange;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      p {
+        margin-top: 1rem;
+        font-size: 1.2rem;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1>발라드 명곡 노래모음</h1>
+      <p>산들 - 너 때문이야</p>
+    </div>
+    <script>
+      gsap.from("h1", {
+        x: -200,
+        opacity: 0,
+        duration: 2,
+        ease: "elastic.out",
+      });
+      gsap.from("p", {
+        y: 50,
+        opacity: 0,
+        duration: 2,
+        delay: 0.5,
+      });
+    </script>
+  </body>
+</html>
